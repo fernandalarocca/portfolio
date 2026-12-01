@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "skipToContent": "Pular para o conteúdo principal"
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre mim",
+    "experience": "Experiência",
+    "skills": "Tecnologias",
+    "projects": "Projetos",
+    "education": "Formação",
+    "certifications": "Certificações",
+    "contact": "Contato",
+    "menuOpen": "Abrir menu de navegação",
+    "menuClose": "Fechar menu de navegação",
+    "mainLabel": "Navegação principal",
+    "mobileLabel": "Menu de navegação móvel"
+  },
+  "theme": {
+    "label": "Alternar tema visual",
+    "switchToLight": "Ativar modo claro",
+    "switchToDark": "Ativar modo escuro",
+    "dark": "Escuro",
+    "light": "Claro"
+  },
+  "language": {
+    "label": "Selecionar idioma",
+    "ptBR": "Português",
+    "enUS": "English"
+  },
+  "hero": {
+    "badge": "Disponível para conexões em tecnologia & inovação",
+    "ctaProjects": "Conheça meus projetos",
+    "ctaResume": "Baixar currículo",
+    "ctaRequestResume": "Solicitar currículo",
+    "resumeSelectTitle": "Escolha o idioma do currículo",
+    "resumeUnavailableNotice": "Currículo em PDF disponível mediante solicitação.",
+    "linkedinLabel": "Perfil no LinkedIn de Fernanda Larocca",
+    "githubLabel": "Perfil no GitHub de Fernanda Larocca",
+    "emailLabel": "Enviar e-mail para Fernanda Larocca",
+    "portraitPlaceholderCaption": "Engenharia de Software & Inovação",
+    "scrollHint": "Explorar trajetória",
+    "codeWindowTitle": "fernanda.profile.ts"
+  },
+  "about": {
+    "eyebrow": "01 // Sobre mim",
+    "title": "Trajetória, foco e propósito técnico",
+    "subtitle": "Desenvolvimento de software aliado à visão analítica, gestão pública e transformação digital.",
+    "pillarsTitle": "Áreas de atuação",
+    "softSkillsTitle": "Competências e postura profissional",
+    "currentRoleLabel": "Atuação atual"
+  },
+  "experience": {
+    "eyebrow": "02 // Experiência",
+    "title": "Trajetória profissional",
+    "subtitle": "Evolução prática entre suporte técnico, desenvolvimento Back-end, Full Stack e inovação no setor público.",
+    "currentBadge": "Atual",
+    "responsibilitiesLabel": "Principais responsabilidades",
+    "technologiesLabel": "Tecnologias associadas",
+    "relatedProjectsLabel": "Projetos relacionados"
+  },
+  "skills": {
+    "eyebrow": "03 // Tecnologias",
+    "title": "Competências técnicas",
+    "subtitle": "Stack organizada por domínio técnico. Selecione uma tecnologia para visualizar experiências e projetos onde foi aplicada.",
+    "selectedHint": "Clique em qualquer tecnologia para explorar onde ela foi utilizada.",
+    "clearSelection": "Limpar seleção",
+    "usedInExperiences": "Aplicada nas experiências",
+    "usedInProjects": "Aplicada nos projetos",
+    "noAssociations": "Competência integrante do repertório técnico geral, disponível para novos projetos.",
+    "viewProject": "Ver detalhes do projeto"
+  },
+  "projects": {
+    "eyebrow": "04 // Projetos",
+    "title": "Projetos profissionais",
+    "subtitle": "Sistemas web e portais desenvolvidos com foco em organização de dados, usabilidade e impacto real.",
+    "filterCategory": "Categoria",
+    "filterTechnology": "Tecnologia",
+    "allCategories": "Todas as categorias",
+    "allTechnologies": "Todas as tecnologias",
+    "resetFilters": "Limpar filtros",
+    "emptyTitle": "Nenhum projeto encontrado com os filtros atuais",
+    "emptyDescription": "Tente selecionar outra categoria ou limpar o filtro de tecnologia.",
+    "viewDetails": "Ver detalhes",
+    "visitSite": "Acessar site",
+    "viewRepo": "Ver repositório",
+    "backToProjects": "Voltar aos projetos",
+    "backToHome": "Voltar à página inicial",
+    "detail": {
+      "overview": "Visão geral",
+      "context": "Contexto",
+      "problem": "Problema identificado",
+      "solution": "Solução desenvolvida",
+      "myRole": "Minha participação",
+      "features": "Principais funcionalidades",
+      "technologies": "Tecnologias utilizadas",
+      "challenges": "Desafios técnicos",
+      "results": "Resultados comprovados",
+      "gallery": "Galeria do projeto",
+      "relatedExperiences": "Experiências relacionadas",
+      "externalLinks": "Links disponíveis",
+      "confidentialityNote": "As ilustrações representam conceitos arquiteturais e funcionais autorizados, sem exposição de dados internos ou código institucional.",
+      "lightboxClose": "Fechar visualização ampliada",
+      "lightboxPrev": "Imagem anterior",
+      "lightboxNext": "Próxima imagem"
+    }
+  },
+  "education": {
+    "eyebrow": "05 // Formação",
+    "title": "Formação acadêmica",
+    "subtitle": "Base sólida em Análise e Desenvolvimento de Sistemas complementada por especialização em Gestão Pública.",
+    "status": {
+      "completed": "Concluído",
+      "in-progress": "Em andamento"
+    }
+  },
+  "certifications": {
+    "eyebrow": "06 // Certificações",
+    "title": "Certificações e cursos",
+    "subtitle": "Atualização contínua em desenvolvimento de software, linguagens, inteligência artificial e formação humana.",
+    "allCategories": "Todas",
+    "emptyCategory": "Nenhuma certificação cadastrada nesta categoria até o momento.",
+    "issuerLabel": "Instituição",
+    "issuedAtLabel": "Emissão",
+    "workloadLabel": "Carga horária",
+    "hoursSuffix": "h",
+    "viewCertificate": "Visualizar certificado",
+    "skillsLabel": "Competências"
+  },
+  "contact": {
+    "eyebrow": "07 // Contato",
+    "title": "Vamos conversar",
+    "subtitle": "Aberta a oportunidades em desenvolvimento de software, projetos inovadores e conexões profissionais.",
+    "channelsTitle": "Canais diretos",
+    "linkedinCta": "Conectar no LinkedIn",
+    "githubCta": "Explorar GitHub",
+    "emailCta": "Enviar e-mail",
+    "formTitle": "Enviar mensagem",
+    "serviceUnavailableTitle": "Formulário em modo de configuração",
+    "serviceUnavailableDescription": "O serviço automatizado de envio de e-mails ainda não foi configurado neste ambiente. Utilize o LinkedIn para entrar em contato diretamente.",
+    "fields": {
+      "name": "Nome completo",
+      "namePlaceholder": "Seu nome",
+      "email": "E-mail",
+      "emailPlaceholder": "voce{'@'}exemplo.com",
+      "subject": "Assunto",
+      "subjectPlaceholder": "Ex.: Oportunidade em Desenvolvimento Full Stack",
+      "message": "Mensagem",
+      "messagePlaceholder": "Descreva brevemente sua proposta, projeto ou dúvida..."
+    },
+    "submit": "Enviar mensagem",
+    "submitting": "Enviando...",
+    "successTitle": "Mensagem enviada com sucesso!",
+    "successDescription": "Obrigada pelo contato. Responderei assim que possível.",
+    "errorGeneric": "Não foi possível enviar sua mensagem no momento.",
+    "errorUnconfigured": "O envio automático não está configurado neste servidor. Por favor, entre em contato pelo LinkedIn.",
+    "validation": {
+      "nameRequired": "Informe seu nome completo (mínimo 2 caracteres).",
+      "emailRequired": "Informe seu endereço de e-mail.",
+      "emailInvalid": "Informe um endereço de e-mail válido.",
+      "subjectRequired": "Informe o assunto da mensagem (mínimo 3 caracteres).",
+      "messageRequired": "Escreva sua mensagem (mínimo 10 caracteres).",
+      "messageTooLong": "A mensagem excede o limite de 2000 caracteres."
+    }
+  },
+  "footer": {
+    "builtWith": "Desenvolvido com Nuxt 4, TypeScript e Tailwind CSS.",
+    "rights": "Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "O conteúdo solicitado não foi localizado ou o endereço está incorreto.",
+    "cta": "Voltar ao início"
+  }
+}

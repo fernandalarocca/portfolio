@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="24" fill="#0B1222" />
+  <rect x="24" y="24" width="912" height="512" rx="18" fill="#151F36" stroke="#94A3B8" stroke-opacity="0.2" />
+  <text x="56" y="72" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="18" font-weight="600">Dashboard de Indicadores, Eventos &amp; Notícias</text>
+  <text x="56" y="96" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="12">Visualização de dados · Pesquisa combinada · Ecossistema PR</text>
+  <!-- Bar Chart Card -->
+  <rect x="56" y="124" width="520" height="230" rx="14" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.16" />
+  <text x="80" y="156" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13" font-weight="600">Distribuição por Segmento</text>
+  <rect x="96" y="270" width="46" height="54" rx="6" fill="#2563EB" />
+  <rect x="166" y="220" width="46" height="104" rx="6" fill="#7C3AED" />
+  <rect x="236" y="190" width="46" height="134" rx="6" fill="#06B6D4" />
+  <rect x="306" y="245" width="46" height="79" rx="6" fill="#2563EB" fill-opacity="0.8" />
+  <rect x="376" y="205" width="46" height="119" rx="6" fill="#7C3AED" fill-opacity="0.85" />
+  <rect x="446" y="260" width="46" height="64" rx="6" fill="#06B6D4" fill-opacity="0.8" />
+  <!-- Donut / Distribution Card -->
+  <rect x="598" y="124" width="306" height="230" rx="14" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.16" />
+  <text x="622" y="156" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="13" font-weight="600">Atores &amp; Ambientes</text>
+  <circle cx="751" cy="245" r="56" stroke="#1E293B" stroke-width="18" />
+  <circle cx="751" cy="245" r="56" stroke="#2563EB" stroke-width="18" stroke-dasharray="160 352" stroke-dashoffset="0" />
+  <circle cx="751" cy="245" r="56" stroke="#06B6D4" stroke-width="18" stroke-dasharray="110 352" stroke-dashoffset="-165" />
+  <circle cx="751" cy="245" r="56" stroke="#7C3AED" stroke-width="18" stroke-dasharray="70 352" stroke-dashoffset="-280" />
+  <!-- Events & News Strip -->
+  <rect x="56" y="376" width="412" height="130" rx="14" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.16" />
+  <text x="80" y="408" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="600">Divulgação de Eventos</text>
+  <rect x="80" y="426" width="340" height="14" rx="4" fill="#1E293B" />
+  <rect x="80" y="452" width="260" height="14" rx="4" fill="#1E293B" />
+  <rect x="80" y="478" width="120" height="14" rx="7" fill="#06B6D4" fill-opacity="0.3" />
+  <rect x="492" y="376" width="412" height="130" rx="14" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.16" />
+  <text x="516" y="408" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="600">Central de Notícias &amp; Ecossistema</text>
+  <rect x="516" y="426" width="340" height="14" rx="4" fill="#1E293B" />
+  <rect x="516" y="452" width="290" height="14" rx="4" fill="#1E293B" />
+  <rect x="516" y="478" width="136" height="14" rx="7" fill="#7C3AED" fill-opacity="0.3" />
+</svg>
