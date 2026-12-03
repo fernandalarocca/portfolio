@@ -19,16 +19,16 @@ export default defineNuxtConfig({
   },
 
   runtimeConfig: {
-    resendApiKey: process.env.NUXT_RESEND_API_KEY || '',
-    contactToEmail: process.env.NUXT_CONTACT_TO_EMAIL || '',
-    contactFromEmail: process.env.NUXT_CONTACT_FROM_EMAIL || 'Portfolio <onboarding@resend.dev>',
-    public: {
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://fernandalarocca.vercel.app'
-    }
-  },
+  resendApiKey: '',
+  contactToEmail: '',
+  contactFromEmail: 'Portfolio <onboarding@resend.dev>',
+  public: {
+    siteUrl: 'https://portfolio-nu-steel-35.vercel.app/'
+  }
+},
 
   i18n: {
-    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://fernandalarocca.vercel.app',
+    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://portfolio-nu-steel-35.vercel.app/',
     locales: [
       {
         code: 'pt-BR',

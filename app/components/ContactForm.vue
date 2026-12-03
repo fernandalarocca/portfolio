@@ -57,6 +57,8 @@ const validateFieldOnBlur = (field: keyof ContactValidationErrors) => {
 }
 
 const handleSubmit = async () => {
+  if (submitStatus.value === 'submitting') return
+
   hasAttemptedSubmit.value = true
   serverErrorMessage.value = ''
   const result = validateContactPayload(formState)
@@ -89,6 +91,8 @@ const handleSubmit = async () => {
     formState.message = ''
     formState.website = ''
     errors.value = {}
+    hasAttemptedSubmit.value = false
+    mountedAt.value = Date.now()
   } catch (err: unknown) {
     submitStatus.value = 'error'
     const fetchErr = err as {
