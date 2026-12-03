@@ -7,24 +7,24 @@ import type { ExperienceItem } from '~/types/portfolio'
  */
 export const experiencesData: ExperienceItem[] = [
   {
-    id: 'residente-tecnica-seia',
+    id: 'residente-tecnico-seia',
     role: {
-      'pt-BR': 'Residente Técnica',
+      'pt-BR': 'Residente Técnico',
       'en-US': 'Technical Resident'
     },
     company: {
       'pt-BR': 'Secretaria de Inovação e Inteligência Artificial do Estado do Paraná (SEIA)',
       'en-US': 'Secretariat of Innovation and Artificial Intelligence of the State of Paraná (SEIA)'
     },
-    organizationShort: 'SEIA — Paraná',
+    organizationShort: 'SEIA — PR',
     period: {
       'pt-BR': 'Atual',
       'en-US': 'Current'
     },
     isCurrent: true,
     location: {
-      'pt-BR': 'Paraná, Brasil',
-      'en-US': 'Paraná, Brazil'
+      'pt-BR': 'Curitiba, Paraná, Brasil',
+      'en-US': 'Curitiba, Paraná, Brazil'
     },
     summary: {
       'pt-BR':
@@ -44,20 +44,29 @@ export const experiencesData: ExperienceItem[] = [
         'Participation in projects focused on public management and innovation ecosystems.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'JavaScript', 'HTML5', 'CSS3', 'MySQL', 'Git'],
+    technologies: ['PHP', 'Laravel', 'Blade', 'Odoo', 'HTML5', 'CSS3', 'MySQL', 'Git'],
     projectSlugs: ['vale-das-araucarias', 'ciclo-descomplica-parana']
   },
   {
-    id: 'desenvolvedora-full-stack',
+    id: 'desenvolvedor-full-stack',
     role: {
-      'pt-BR': 'Desenvolvedora Full Stack',
+      'pt-BR': 'Desenvolvedor Full Stack',
       'en-US': 'Full Stack Developer'
     },
-    company: null,
+    company: {
+      'pt-BR': 'FiqOn',
+      'en-US': 'FiqOn'
+    },
     organizationShort: null,
-    period: null,
+    period: {
+      'pt-BR': 'Mar 2024 - Mai 2024',
+      'en-US': 'Mar 2024 - May 2024'
+    },
     isCurrent: false,
-    location: null,
+    location: {
+      'pt-BR': 'Guarapuava, Paraná, Brasil',
+      'en-US': 'Guarapuava, Paraná, Brazil'
+    },
     summary: {
       'pt-BR':
         'Desenvolvimento ponta a ponta de aplicações web e integração entre sistemas por meio de serviços e APIs.',
@@ -81,38 +90,50 @@ export const experiencesData: ExperienceItem[] = [
     technologies: ['JavaScript', 'APIs REST', 'Webservices', 'HTML5', 'CSS3', 'Git']
   },
   {
-    id: 'desenvolvedora-back-end',
+    id: 'desenvolvedor-back-end',
     role: {
-      'pt-BR': 'Desenvolvedora Back-end',
+      'pt-BR': 'Desenvolvedor Back-end',
       'en-US': 'Back-end Developer'
     },
-    company: null,
+    company: {
+      'pt-BR': 'Let\'s',
+      'en-US': 'Let\'s'
+    },
     organizationShort: null,
-    period: null,
+    period: {
+      'pt-BR': 'Jul 2023 - Mar 2024',
+      'en-US': 'Jul 2023 - Mar 2024'
+    },
     isCurrent: false,
-    location: null,
+    location: {
+      'pt-BR': 'Guarapuava, Paraná, Brasil',
+      'en-US': 'Guarapuava, Paraná, Brazil'
+    },
     summary: {
       'pt-BR':
-        'Construção e evolução de funcionalidades back-end em PHP e Laravel com foco em manutenibilidade e versionamento.',
+        'Construção e evolução de funcionalidades back-end em PHP e Laravel, com foco em manutenibilidade e versionamento, além da aquisição de conhecimentos básicos em desenvolvimento front-end com Vue.js e Nuxt, e em conteinerização de aplicações com Docker.',
       'en-US':
-        'Development and maintenance of back-end features using PHP and Laravel with focus on maintainability and version control.'
+        'Development and enhancement of back-end features using PHP and Laravel, with a focus on maintainability and version control, alongside the acquisition of foundational knowledge in front-end development with Vue.js and Nuxt, and application containerization with Docker.'
     },
     responsibilities: {
       'pt-BR': [
         'Desenvolvimento utilizando PHP e Laravel;',
+        'Desenvolvimento front-end com Vue.js, Nuxt e Bootstrap;',
         'Utilização do template engine Blade;',
         'Versionamento de código com Git e GitHub;',
-        'Desenvolvimento e manutenção de funcionalidades.'
+        'Desenvolvimento e manutenção de funcionalidades;',
+        'Conteinerização de aplicações com Docker.'
       ],
       'en-US': [
         'Development using PHP and Laravel;',
+        'Front-end development using Vue.js, Nuxt and Bootstrap;',
         'Use of the Blade template engine;',
         'Code versioning with Git and GitHub;',
-        'Development and maintenance of features.'
+        'Development and maintenance of features;',
+        'Application containerization with Docker.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'MySQL', 'Git', 'GitHub'],
-    projectSlugs: ['ciclo-descomplica-parana']
+    technologies: ['PHP', 'Laravel', 'Blade', 'MySQL', 'Git', 'GitHub', 'Docker', 'Vue.js', 'Nuxt', 'Bootstrap']
   },
   {
     id: 'suporte-tecnico',
@@ -120,11 +141,20 @@ export const experiencesData: ExperienceItem[] = [
       'pt-BR': 'Suporte Técnico',
       'en-US': 'Technical Support'
     },
-    company: null,
+    company: {
+      'pt-BR': 'K13 Agência Web',
+      'en-US': 'K13 Web Agency'
+    },
     organizationShort: null,
-    period: null,
+    period: {
+      'pt-BR': 'Set 2022 - Jul 2023',
+      'en-US': 'Sep 2022 - Jul 2023'
+    },
     isCurrent: false,
-    location: null,
+    location: {
+      'pt-BR': 'Guarapuava, Paraná, Brasil',
+      'en-US': 'Guarapuava, Paraná, Brazil'
+    },
     summary: {
       'pt-BR':
         'Atendimento técnico, diagnóstico de incidentes, administração de hospedagem e sustentação de sites WordPress.',

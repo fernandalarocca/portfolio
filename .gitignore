@@ -8,14 +8,20 @@ dist
 # Dependencies
 node_modules
 
+# Logs
+*.log
+npm-debug.log*
+
 # Environment variables
 .env
 .env.*
 !.env.example
 
-# Logs
-*.log
-npm-debug.log*
+# IDE
+.idea/
+
+# Vercel
+.vercel/
 
 # OS / Editor
 .DS_Store
@@ -28,3 +34,7 @@ Thumbs.db
 playwright-report
 test-results
 coverage
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -325,7 +325,10 @@ useHead(() => ({
         <h2 class="mb-5 text-xl font-bold text-(--text-primary)">
           {{ t('projects.detail.gallery') }}
         </h2>
-        <ProjectGallery :images="project.gallery" />
+        <ProjectGallery
+        :images="project.gallery"
+        :disclaimer="project.disclaimer"
+        />
       </section>
     </div>
   </div>

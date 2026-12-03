@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import { ChevronLeft, ChevronRight, Expand, X } from '@lucide/vue'
-import type { ProjectImage } from '~/types/portfolio'
+import { ChevronLeft, ChevronRight, Expand, X, ShieldAlert } from '@lucide/vue'
+import type { ProjectImage, LocalizedText } from '~/types/portfolio'
 
 interface Props {
   images: ProjectImage[]
+  disclaimer?: LocalizedText | null
 }
 
 const props = defineProps<Props>()
@@ -52,6 +53,36 @@ onBeforeUnmount(() => {
 
 <template>
   <div>
+    <!-- Aviso de confidencialidade -->
+    <div
+      v-if="disclaimer"
+      class="mb-6 rounded-xl border border-amber-500/30 bg-amber-500/5 p-5"
+      role="note"
+    >
+      <div class="flex items-start gap-3">
+        <ShieldAlert
+          class="h-5 w-5 shrink-0 text-amber-500"
+          aria-hidden="true"
+        />
+
+        <div>
+          <h3 class="mb-2 font-semibold text-amber-500">
+            {{
+              localizeText({
+                'pt-BR': 'Aviso de confidencialidade',
+                'en-US': 'Confidentiality notice'
+              })
+            }}
+          </h3>
+
+          <p class="text-sm leading-relaxed text-(--text-secondary)">
+            {{ localizeText(disclaimer) }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Galeria de imagens -->
     <div class="grid gap-5 sm:grid-cols-2">
       <figure
         v-for="(image, index) in images"

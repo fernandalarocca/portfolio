@@ -24,7 +24,7 @@ export const projectsData: ProjectItem[] = [
         'Portal dedicated to the innovation ecosystem of the State of Paraná, bringing together startups, innovation-promoting environments, indicators, events, and news.'
     },
     coverImage: {
-      src: '/images/projects/vale-das-araucarias-cover.svg',
+      src: '/images/projects/vale-das-araucarias-cover.png',
       alt: {
         'pt-BR':
           'Ilustração conceitual da interface do Portal Vale das Araucárias com mapa interativo e indicadores',
@@ -100,7 +100,7 @@ export const projectsData: ProjectItem[] = [
     results: null,
     gallery: [
       {
-        src: '/images/projects/vale-das-araucarias-cover.svg',
+        src: '/images/projects/vale-das-araucarias-cover.png',
         alt: {
           'pt-BR':
             'Visualização conceitual do mapa interativo e painel de ecossistema do Vale das Araucárias',
@@ -108,26 +108,26 @@ export const projectsData: ProjectItem[] = [
             'Conceptual view of the interactive map and ecosystem panel of Vale das Araucárias'
         },
         caption: {
-          'pt-BR': 'Mapeamento interativo de atores e ambientes de inovação',
-          'en-US': 'Interactive mapping of innovation actors and environments'
+          'pt-BR': 'Página inicial do portal',
+          'en-US': 'Portal\'s home page'
         }
       },
       {
-        src: '/images/projects/vale-das-araucarias-dashboard.svg',
+        src: '/images/projects/vale-das-araucarias-mapa.png',
         alt: {
           'pt-BR':
             'Visualização conceitual do dashboard de indicadores, eventos e filtros de pesquisa',
           'en-US': 'Conceptual view of the indicators dashboard, events, and search filters'
         },
         caption: {
-          'pt-BR': 'Dashboard de indicadores e central de eventos e notícias',
-          'en-US': 'Indicators dashboard and events & news hub'
+          'pt-BR': 'Mapa das startups do Paraná',
+          'en-US': 'Paraná\'s startups map'
         }
       }
     ],
     demoUrl: 'https://portalvaledasaraucarias.com.br/',
     repoUrl: null,
-    experienceIds: ['residente-tecnica-seia'],
+    experienceIds: ['residente-tecnico-seia'],
     featured: true,
     year: null
   },
@@ -207,7 +207,7 @@ export const projectsData: ProjectItem[] = [
         'Responsive interface.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'JavaScript', 'MySQL'],
+    technologies: ['PHP', 'Laravel', 'Blade', 'JavaScript', 'PostgreSQL'],
     technicalChallenges: {
       'pt-BR': [
         'Manter consistência entre filtros, ordenação e paginação em listagens com múltiplos critérios;',
@@ -221,6 +221,10 @@ export const projectsData: ProjectItem[] = [
       ]
     },
     results: null,
+    disclaimer: {
+      'pt-BR': 'Por se tratar de um sistema institucional que contém informações sensíveis e de acesso restrito, não são disponibilizadas capturas de tela reais da aplicação. As imagens apresentadas são representações meramente ilustrativas, destinadas à demonstração visual das funcionalidades do sistema, preservando a confidencialidade dos dados institucionais.',
+      'en-US': 'As this is an institutional system containing sensitive and restricted-access information, actual screenshots of the application are not publicly available. The images presented are for illustrative purposes only, intended to demonstrate the system\'s functionality while preserving the confidentiality of institutional data.'
+    },
     gallery: [
       {
         src: '/images/projects/descomplica-parana-cover.svg',

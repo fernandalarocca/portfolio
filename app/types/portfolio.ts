@@ -133,6 +133,7 @@ export interface ProjectItem {
   technologies: string[]
   technicalChallenges: LocalizedList
   results: LocalizedList | null
+  disclaimer?: LocalizedText | null
   gallery: ProjectImage[]
   demoUrl: string | null
   repoUrl: string | null
@@ -162,13 +163,14 @@ export type CertificationCategoryId =
   | 'public-management'
   | 'professional-development'
   | 'languages'
+  | 'culture'
 
 export interface CertificationItem {
   id: string
   title: LocalizedText
   category: CertificationCategoryId
-  issuer: string | null
-  issuedAt: string | null
+  issuer: LocalizedText | null
+  issuedAt: LocalizedText | null
   workloadHours: number | null
   skills: LocalizedList
   certificateUrl: string | null

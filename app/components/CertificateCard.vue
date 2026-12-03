@@ -44,14 +44,14 @@ const hasCertificateLink = computed(() => isSafeUrl(props.certificate.certificat
       >
         <div v-if="certificate.issuer" class="flex items-center gap-1.5">
           <Building class="h-3.5 w-3.5 text-(--text-muted)" aria-hidden="true" />
-          <dt class="sr-only">{{ t('certifications.issuerLabel') }}</dt>
-          <dd class="font-medium text-(--text-primary)">{{ certificate.issuer }}</dd>
+          <dt class="sr-only">{{ localizeText('certifications.issuerLabel') }}</dt>
+          <dd class="font-medium text-(--text-primary)">{{ localizeText(certificate.issuer) }}</dd>
         </div>
 
         <div v-if="certificate.issuedAt" class="flex items-center gap-1.5 font-mono">
           <Calendar class="h-3.5 w-3.5 text-(--text-muted)" aria-hidden="true" />
-          <dt class="sr-only">{{ t('certifications.issuedAtLabel') }}</dt>
-          <dd>{{ certificate.issuedAt }}</dd>
+          <dt class="sr-only">{{ localizeText('certifications.issuedAtLabel') }}</dt>
+          <dd>{{ localizeText(certificate.issuedAt) }}</dd>
         </div>
 
         <div v-if="certificate.workloadHours" class="flex items-center gap-1.5 font-mono">

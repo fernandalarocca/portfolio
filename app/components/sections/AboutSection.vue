@@ -69,9 +69,8 @@ const iconMap: Record<string, Component> = {
               </li>
             </ul>
           </div>
-        </div>
 
-        <!-- Strategic Pillars Bento Row -->
+          <!-- Strategic Pillars Bento Row -->
         <div
           v-for="pillar in profileData.about.pillars"
           :key="pillar.id"
@@ -88,6 +87,7 @@ const iconMap: Record<string, Component> = {
           <p class="mt-2 text-sm leading-relaxed text-(--text-secondary)">
             {{ localizeText(pillar.description) }}
           </p>
+        </div>
         </div>
       </div>
     </div>
