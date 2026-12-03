@@ -4,7 +4,11 @@ import type { ContactValidationErrors } from '~/types/portfolio'
 import { validateContactPayload } from '~/utils/contactValidation'
 
 const { t } = useI18n()
-const { isServiceConfigured, prefillSubject } = useContactAvailability()
+const {
+  isServiceConfigured,
+  isCheckingStatus,
+  prefillSubject
+} = useContactAvailability()
 
 const formState = reactive({
   name: '',
@@ -57,7 +61,11 @@ const validateFieldOnBlur = (field: keyof ContactValidationErrors) => {
 }
 
 const handleSubmit = async () => {
-  if (submitStatus.value === 'submitting') return
+  if (
+    submitStatus.value === 'submitting' ||
+    isCheckingStatus.value ||
+    !isServiceConfigured.value
+  ) return
 
   hasAttemptedSubmit.value = true
   serverErrorMessage.value = ''
@@ -128,7 +136,7 @@ const handleSubmit = async () => {
 
     <!-- Honest status notice when email service is not configured -->
     <div
-      v-if="!isServiceConfigured"
+      v-if="!isCheckingStatus && !isServiceConfigured"
       data-testid="contact-unconfigured-notice"
       role="status"
       class="flex items-start gap-3 rounded-xl border border-amber-500/35 bg-amber-500/10 p-4 text-xs leading-relaxed text-amber-800 dark:text-amber-200"
@@ -310,7 +318,11 @@ const handleSubmit = async () => {
     <button
       type="submit"
       data-testid="contact-submit-btn"
-      :disabled="submitStatus === 'submitting'"
+      :disabled="
+        submitStatus === 'submitting' ||
+        isCheckingStatus ||
+        !isServiceConfigured
+      "
       class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-blue px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-brand-blue/90 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
     >
       <Send class="h-4 w-4" aria-hidden="true" />

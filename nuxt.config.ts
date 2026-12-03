@@ -25,28 +25,28 @@ export default defineNuxtConfig({
   public: {
     siteUrl: 'https://portfolio-nu-steel-35.vercel.app/'
   }
-},
+  },
 
   i18n: {
-    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://portfolio-nu-steel-35.vercel.app/',
-    locales: [
-      {
-        code: 'pt-BR',
-        language: 'pt-BR',
-        name: 'Português (BR)',
-        file: 'pt-BR.json'
-      },
-      {
-        code: 'en-US',
-        language: 'en-US',
-        name: 'English (US)',
-        file: 'en-US.json'
-      }
-    ],
-    defaultLocale: 'pt-BR',
-    strategy: 'prefix_except_default',
-    langDir: 'locales',
-    detectBrowserLanguage: false
+  baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://portfolio-nu-steel-35.vercel.app',
+  locales: [
+    {
+      code: 'pt-BR',
+      language: 'pt-BR',
+      name: 'Português (BR)',
+      file: 'pt-BR.json'
+    },
+    {
+      code: 'en-US',
+      language: 'en-US',
+      name: 'English (US)',
+      file: 'en-US.json'
+    }
+  ],
+  defaultLocale: 'pt-BR',
+  strategy: 'prefix_except_default',
+  langDir: 'locales',
+  detectBrowserLanguage: false
   },
 
   app: {
