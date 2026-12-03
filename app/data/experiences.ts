@@ -44,7 +44,7 @@ export const experiencesData: ExperienceItem[] = [
         'Participation in projects focused on public management and innovation ecosystems.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'Odoo', 'HTML5', 'CSS3', 'MySQL', 'Git'],
+    technologies: ['PHP', 'TypeScript', 'HTML5', 'CSS3', 'React.js', 'Next.js', 'Tailwind CSS', 'Blade', 'Leaflet', 'amCharts', 'Laravel', 'Node.js', 'Nodemailer', 'MySQL', 'PostgreSQL', 'Odoo', 'Git', 'GitHub', 'Docker', 'Linux', 'Ubuntu', 'Caddy', 'Hostinger VPS', 'Google Cloud', 'Antigravity IDE', 'Claude Code', 'Codex'],
     projectSlugs: ['vale-das-araucarias', 'ciclo-descomplica-parana']
   },
   {
@@ -87,7 +87,7 @@ export const experiencesData: ExperienceItem[] = [
         'Use of JavaScript and webservices.'
       ]
     },
-    technologies: ['JavaScript', 'APIs REST', 'Webservices', 'HTML5', 'CSS3', 'Git']
+    technologies: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'Node.js', 'APIs REST', 'Webservices', 'Git', 'GitHub']
   },
   {
     id: 'desenvolvedor-back-end',
@@ -133,7 +133,7 @@ export const experiencesData: ExperienceItem[] = [
         'Application containerization with Docker.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'MySQL', 'Git', 'GitHub', 'Docker', 'Vue.js', 'Nuxt', 'Bootstrap']
+    technologies: ['PHP', 'Vue.js', 'Nuxt', 'Bootstrap', 'Tailwind CSS', 'Blade', 'Laravel', 'MySQL', 'Git', 'GitHub', 'Docker']
   },
   {
     id: 'suporte-tecnico',
@@ -177,6 +177,6 @@ export const experiencesData: ExperienceItem[] = [
         'Website development using Divi.'
       ]
     },
-    technologies: ['WordPress', 'Divi', 'cPanel', 'HTML5', 'CSS3']
+    technologies: ['HTML5', 'CSS3', 'WordPress', 'Divi', 'cPanel']
   }
 ]

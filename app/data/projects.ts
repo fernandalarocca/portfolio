@@ -84,7 +84,7 @@ export const projectsData: ProjectItem[] = [
         'Data visualization.'
       ]
     },
-    technologies: ['PHP', 'JavaScript', 'HTML5', 'CSS3', 'MySQL'],
+    technologies: ['TypeScript', 'Next.js', 'React.js', 'Tailwind CSS', 'Node.js', 'PostgreSQL', 'Leaflet', 'amCharts', 'Nodemailer', 'Docker', 'Caddy', 'Ubuntu', 'Linux', 'Hostinger VPS', 'Google Cloud', 'Antigravity IDE', 'Codex', 'Claude Code', 'Git', 'GitHub'],
     technicalChallenges: {
       'pt-BR': [
         'Organizar diferentes entidades do ecossistema (startups, ambientes promotores, eventos e notícias) em fluxos claros de consulta e cadastro;',
@@ -207,7 +207,7 @@ export const projectsData: ProjectItem[] = [
         'Responsive interface.'
       ]
     },
-    technologies: ['PHP', 'Laravel', 'Blade', 'JavaScript', 'PostgreSQL'],
+    technologies: ['PHP', 'JavaScript', 'Bootstrap', 'Blade', 'Laravel', 'PostgreSQL', 'Git', 'GitHub'],
     technicalChallenges: {
       'pt-BR': [
         'Manter consistência entre filtros, ordenação e paginação em listagens com múltiplos critérios;',
@@ -256,5 +256,253 @@ export const projectsData: ProjectItem[] = [
     experienceIds: ['residente-tecnica-seia', 'desenvolvedora-back-end'],
     featured: true,
     year: null
+  },
+  {
+  slug: 'portfolio-profissional',
+  title: {
+    'pt-BR': 'Portfólio Profissional',
+    'en-US': 'Professional Portfolio'
+  },
+  category: 'web-development',
+  categoryLabel: {
+    'pt-BR': 'Desenvolvimento Web & Portfólio',
+    'en-US': 'Web Development & Portfolio'
+  },
+  shortDescription: {
+    'pt-BR':
+      'Portfólio profissional bilíngue desenvolvido para apresentar experiências, competências técnicas, formação acadêmica e projetos de software, com interface responsiva, animações e formulário de contato.',
+    'en-US':
+      'Bilingual professional portfolio designed to showcase work experience, technical skills, academic background, and software projects, featuring a responsive interface, animations, and a contact form.'
+  },
+  coverImage: {
+    src: '/images/projects/portfolio-cover.png',
+    alt: {
+      'pt-BR':
+        'Página inicial do portfólio profissional desenvolvido com Nuxt, TypeScript e Tailwind CSS',
+      'en-US':
+        'Homepage of the professional portfolio built with Nuxt, TypeScript, and Tailwind CSS'
+    },
+    caption: {
+      'pt-BR': 'Página inicial e apresentação profissional',
+      'en-US': 'Homepage and professional introduction'
+    }
+  },
+  context: {
+    'pt-BR':
+      'A construção de uma presença digital profissional permite apresentar experiências, conhecimentos técnicos e projetos de maneira mais abrangente e personalizada, complementando plataformas tradicionais de recrutamento e networking profissional.',
+    'en-US':
+      'Building a professional digital presence enables a more comprehensive and personalized presentation of work experience, technical knowledge, and projects, complementing traditional recruitment and professional networking platforms.'
+  },
+  problem: {
+    'pt-BR':
+      'Currículos tradicionais e plataformas profissionais possuem limitações na apresentação de projetos, funcionalidades desenvolvidas, desafios técnicos e contribuições individuais, dificultando uma demonstração mais aprofundada das competências profissionais.',
+    'en-US':
+      'Traditional resumes and professional platforms have limitations when presenting projects, implemented features, technical challenges, and individual contributions, making it difficult to provide a more comprehensive demonstration of professional skills.'
+  },
+  solution: {
+    'pt-BR':
+      'Desenvolvimento de uma aplicação web utilizando Nuxt 4, TypeScript e Tailwind CSS, com arquitetura baseada em componentes reutilizáveis, internacionalização, organização estruturada de conteúdos, páginas individuais de projetos, galerias interativas, animações e integração com serviço de envio de e-mails.',
+    'en-US':
+      'Development of a web application using Nuxt 4, TypeScript, and Tailwind CSS, featuring a reusable component-based architecture, internationalization, structured content organization, individual project pages, interactive galleries, animations, and email service integration.'
+  },
+  myRole: {
+    'pt-BR':
+      'Planejamento, desenvolvimento e implementação do portfólio, incluindo definição da arquitetura da aplicação, organização e tipagem dos dados, desenvolvimento de componentes, internacionalização, construção da interface responsiva, integração de serviços externos, versionamento e publicação da aplicação.',
+    'en-US':
+      'Planning, development, and implementation of the portfolio, including application architecture definition, data organization and typing, component development, internationalization, responsive interface development, external service integration, version control, and application deployment.'
+  },
+  features: {
+    'pt-BR': [
+      'Apresentação profissional personalizada;',
+      'Histórico de experiências profissionais;',
+      'Apresentação da formação acadêmica;',
+      'Organização de competências técnicas;',
+      'Catálogo de projetos desenvolvidos;',
+      'Páginas individuais de detalhamento dos projetos;',
+      'Galerias interativas com visualização ampliada de imagens;',
+      'Internacionalização em português e inglês;',
+      'Componentes reutilizáveis;',
+      'Tipagem estática dos dados;',
+      'Animações e transições de interface;',
+      'Formulário de contato com integração de e-mail;',
+      'Gerenciamento de variáveis de ambiente;',
+      'Interface responsiva;',
+      'Versionamento de código;',
+      'Publicação em ambiente de produção.'
+    ],
+    'en-US': [
+      'Personalized professional introduction;',
+      'Professional experience history;',
+      'Academic background presentation;',
+      'Technical skills organization;',
+      'Developed project catalog;',
+      'Individual project detail pages;',
+      'Interactive galleries with enlarged image viewing;',
+      'Portuguese and English internationalization;',
+      'Reusable components;',
+      'Static data typing;',
+      'Interface animations and transitions;',
+      'Contact form with email integration;',
+      'Environment variable management;',
+      'Responsive interface;',
+      'Source code version control;',
+      'Production deployment.'
+    ]
+  },
+  technologies: [
+    'TypeScript',
+    'JavaScript',
+    'HTML5',
+    'CSS3',
+    'Vue.js',
+    'Nuxt',
+    'Tailwind CSS',
+    'Motion for Vue',
+    'Nuxt i18n',
+    'Lucide',
+    'Resend',
+    'Node.js',
+    'ESLint',
+    'Vite',
+    'Git',
+    'GitHub',
+    'Vercel'
+  ],
+  technicalChallenges: {
+    'pt-BR': [
+      'Estruturar uma arquitetura modular com componentes reutilizáveis, facilitando a manutenção e a expansão da aplicação;',
+      'Modelar e tipar os dados dos projetos, experiências profissionais e competências técnicas utilizando TypeScript;',
+      'Implementar a internacionalização dos conteúdos estáticos e dinâmicos, mantendo a consistência entre as versões em português e inglês;',
+      'Desenvolver galerias interativas com navegação e ampliação de imagens;',
+      'Integrar o formulário de contato a um serviço externo de envio de e-mails, preservando a segurança das credenciais por meio de variáveis de ambiente;',
+      'Garantir a responsividade e a consistência visual da aplicação em diferentes dispositivos e resoluções;',
+      'Configurar o versionamento e a publicação da aplicação utilizando GitHub e Vercel;',
+      'Apresentar projetos institucionais preservando a confidencialidade de informações sensíveis.'
+    ],
+    'en-US': [
+      'Structuring a modular architecture with reusable components to facilitate application maintenance and expansion;',
+      'Modeling and typing project, professional experience, and technical skill data using TypeScript;',
+      'Implementing internationalization for static and dynamic content while maintaining consistency between Portuguese and English versions;',
+      'Developing interactive galleries with image navigation and enlargement;',
+      'Integrating the contact form with an external email service while protecting credentials through environment variables;',
+      'Ensuring application responsiveness and visual consistency across different devices and screen resolutions;',
+      'Configuring version control and application deployment using GitHub and Vercel;',
+      'Presenting institutional projects while preserving the confidentiality of sensitive information.'
+    ]
+  },
+  results: {
+    'pt-BR': [
+      'Centralização das informações profissionais, acadêmicas e técnicas em uma única plataforma;',
+      'Apresentação detalhada dos projetos, tecnologias utilizadas e desafios enfrentados durante o desenvolvimento;',
+      'Disponibilização de conteúdo bilíngue para oportunidades nacionais e internacionais;',
+      'Construção de uma arquitetura modular que facilita a manutenção e a inclusão de novos conteúdos;',
+      'Disponibilização pública do portfólio em ambiente de produção;',
+      'Demonstração prática de competências em desenvolvimento web moderno.'
+    ],
+    'en-US': [
+      'Centralization of professional, academic, and technical information within a single platform;',
+      'Detailed presentation of projects, technologies used, and challenges encountered during development;',
+      'Availability of bilingual content for national and international opportunities;',
+      'Development of a modular architecture that facilitates maintenance and the addition of new content;',
+      'Public availability of the portfolio in a production environment;',
+      'Practical demonstration of modern web development skills.'
+    ]
+  },
+  disclaimer: null,
+  gallery: [
+    {
+      src: '/images/projects/portfolio-cover.png',
+      alt: {
+        'pt-BR': 'Página inicial do portfólio profissional',
+        'en-US': 'Professional portfolio homepage'
+      },
+      caption: {
+        'pt-BR': 'Página inicial e identidade visual',
+        'en-US': 'Homepage and visual identity'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-experience.png',
+      alt: {
+        'pt-BR': 'Seção de experiências profissionais',
+        'en-US': 'Professional experience section'
+      },
+      caption: {
+        'pt-BR': 'Apresentação da trajetória profissional',
+        'en-US': 'Professional career overview'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-skills.png',
+      alt: {
+        'pt-BR': 'Seção de competências técnicas e tecnologias',
+        'en-US': 'Technical skills and technologies section'
+      },
+      caption: {
+        'pt-BR': 'Organização das competências técnicas',
+        'en-US': 'Technical skills organization'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-projects.png',
+      alt: {
+        'pt-BR': 'Catálogo de projetos desenvolvidos',
+        'en-US': 'Developed project catalog'
+      },
+      caption: {
+        'pt-BR': 'Apresentação dos projetos de software',
+        'en-US': 'Software project showcase'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-project-details.png',
+      alt: {
+        'pt-BR': 'Página de detalhamento individual de um projeto',
+        'en-US': 'Individual project detail page'
+      },
+      caption: {
+        'pt-BR': 'Detalhamento de funcionalidades, tecnologias e desafios técnicos',
+        'en-US': 'Detailed overview of features, technologies, and technical challenges'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-english.png',
+      alt: {
+        'pt-BR': 'Versão em inglês do portfólio profissional',
+        'en-US': 'English version of the professional portfolio'
+      },
+      caption: {
+        'pt-BR': 'Internacionalização da aplicação',
+        'en-US': 'Application internationalization'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-contact.png',
+      alt: {
+        'pt-BR': 'Seção de contato do portfólio profissional',
+        'en-US': 'Professional portfolio contact section'
+      },
+      caption: {
+        'pt-BR': 'Interface de contato profissional',
+        'en-US': 'Professional contact interface'
+      }
+    },
+    {
+      src: '/images/projects/portfolio-mobile.png',
+      alt: {
+        'pt-BR': 'Versão responsiva do portfólio em dispositivos móveis',
+        'en-US': 'Responsive portfolio version on mobile devices'
+      },
+      caption: {
+        'pt-BR': 'Responsividade e adaptação a dispositivos móveis',
+        'en-US': 'Responsiveness and mobile device adaptation'
+      }
+    }
+  ],
+  demoUrl: 'https://portfolio-nu-steel-35.vercel.app/',
+  repoUrl: null,
+  experienceIds: [],
+  featured: true,
+  year: '2026'
   }
 ]

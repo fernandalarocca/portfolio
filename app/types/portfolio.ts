@@ -94,7 +94,7 @@ export interface ExperienceItem {
   projectSlugs?: string[]
 }
 
-export type SkillCategoryId = 'languages' | 'frontend' | 'backend' | 'databases' | 'cms' | 'tools'
+export type SkillCategoryId = 'languages' | 'frontend' | 'backend' | 'databases' | 'cms' | 'tools' | 'ai'
 
 export interface SkillItem {
   id: string
@@ -110,7 +110,7 @@ export interface SkillCategory {
   skills: SkillItem[]
 }
 
-export type ProjectCategoryId = 'innovation-ecosystem' | 'public-management' | 'web-systems'
+export type ProjectCategoryId = 'innovation-ecosystem' | 'public-management' | 'web-systems' | 'web-development'
 
 export interface ProjectImage {
   src: string

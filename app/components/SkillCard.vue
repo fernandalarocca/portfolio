@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Blocks, Database, Layout, Server, Terminal, Wrench } from '@lucide/vue'
+import { Blocks, Database, Layout, Server, Terminal, Wrench, BrainCircuit } from '@lucide/vue'
 import type { SkillCategory } from '~/types/portfolio'
 import { countSkillUsage } from '~/utils/projectFilters'
 
@@ -22,7 +22,8 @@ const iconMap: Record<string, Component> = {
   Server,
   Database,
   Blocks,
-  Wrench
+  Wrench,
+  BrainCircuit
 }
 
 const getUsageCount = (skillName: string) =>

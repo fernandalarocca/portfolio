@@ -29,9 +29,16 @@ export const skillCategoriesData: SkillCategory[] = [
       { id: 'nuxt', name: 'Nuxt', category: 'frontend' },
       { id: 'angular', name: 'Angular', category: 'frontend' },
       { id: 'ionic', name: 'Ionic', category: 'frontend' },
+      { id: 'reactjs', name: 'React.js', category: 'frontend'},
+      { id: 'nextjs', name: 'Next.js', category: 'frontend' },
       { id: 'bootstrap', name: 'Bootstrap', category: 'frontend' },
       { id: 'tailwindcss', name: 'Tailwind CSS', category: 'frontend' },
-      { id: 'blade', name: 'Blade', category: 'frontend' }
+      { id: 'blade', name: 'Blade', category: 'frontend' },
+      { id: 'amcharts', name: 'amCharts', category: 'frontend'},
+      { id: 'leaflet', name: 'Leaflet', category: 'frontend'},
+      { id: 'motionforvue', name: 'Motion for Vue', category: 'frontend'},
+      { id: 'nuxti18n', name: 'Nuxt i18n', category: 'frontend'},
+      { id: 'Lucide', name: 'Lucide', category: 'frontend'}
     ]
   },
   {
@@ -45,7 +52,9 @@ export const skillCategoriesData: SkillCategory[] = [
       { id: 'laravel', name: 'Laravel', category: 'backend' },
       { id: 'nodejs', name: 'Node.js', category: 'backend' },
       { id: 'apis-rest', name: 'APIs REST', category: 'backend' },
-      { id: 'webservices', name: 'Webservices', category: 'backend' }
+      { id: 'webservices', name: 'Webservices', category: 'backend' },
+      {id: 'nodemailer', name: 'Nodemailer', category: 'backend'},
+      {id: 'resend', name: 'Resend', category: 'backend'}
     ]
   },
   {
@@ -86,7 +95,27 @@ export const skillCategoriesData: SkillCategory[] = [
       { id: 'github', name: 'GitHub', category: 'tools' },
       { id: 'docker', name: 'Docker', category: 'tools' },
       { id: 'linux', name: 'Linux', category: 'tools' },
-      { id: 'cpanel', name: 'cPanel', category: 'tools' }
+      {id: 'ubuntu', name: 'Ubuntu', category: 'tools'},
+      { id: 'cpanel', name: 'cPanel', category: 'tools' },
+      { id: 'caddy', name: 'Caddy', category: 'tools' },
+      { id: 'googlecloud', name: 'Google Cloud', category: 'tools' },
+      { id: 'hostingervps', name: 'Hostinger VPS', category: 'tools' },
+      { id: 'eslint', name: 'ESLint', category: 'tools' },
+      { id: 'vite', name: 'Vite', category: 'tools' },
+      { id: 'vercel', name: 'Vercel', category: 'tools' }
+    ]
+  },
+  {
+    id: 'ai',
+    title: {
+      'pt-BR': 'Inteligência artificial e desenvolvimento assistido',
+      'en-US': 'Artificial intelligence & assisted development'
+    },
+    icon: 'BrainCircuit',
+    skills: [
+      { id: 'antigravityide', name: 'Antigravity IDE', category: 'ai' },
+      { id: 'claudecode', name: 'Claude Code', category: 'ai' },
+      { id: 'codex', name: 'Codex', category: 'ai' }
     ]
   }
 ]
