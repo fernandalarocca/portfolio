@@ -1,113 +1,187 @@
-# Portfólio Web Profissional — Fernanda Larocca
 
-Portfólio profissional desenvolvido com **Nuxt 4**, **Vue 3 (Composition API)**, **TypeScript** e **Tailwind CSS v4**, projetado para apresentar trajetória, competências técnicas, projetos, formação acadêmica, certificações e canais de contato de **Fernanda Larocca** (Desenvolvedora de Software | Analista de Sistemas | Residente Técnica na SEIA/PR).
+# Portfólio Profissional | Fernanda Larocca
 
-## Tecnologias Utilizadas
+![Nuxt](https://img.shields.io/badge/Nuxt%204-002E3B?style=for-the-badge&logo=nuxt&logoColor=00DC82)
+![Vue.js](https://img.shields.io/badge/Vue.js%203-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-- **Framework:** Nuxt 4 (`nuxt@^4.7.1`)
-- **UI & Linguagem:** Vue 3 (Composition API) & TypeScript (`strict: true`)
-- **Estilização:** Tailwind CSS v4 (`@tailwindcss/vite`)
-- **Tipografia:** `@fontsource-variable/inter` e `@fontsource-variable/jetbrains-mono`
-- **Ícones:** `@lucide/vue`
-- **Animações:** `motion-v` + `@vueuse/core` (com suporte a `prefers-reduced-motion`)
-- **Internacionalização:** `@nuxtjs/i18n` (`pt-BR` padrão e `en-US`)
-- **Qualidade:** ESLint (`@nuxt/eslint`), Prettier (`eslint-config-prettier`)
-- **Testes:** Vitest (`@nuxt/test-utils`, `happy-dom`), Playwright e `@axe-core/playwright`
-- **Deploy:** Preparado para Vercel (`vercel.json` + rotas Nitro)
+## 🌐 Acesse o portfólio
 
-## Pré-requisitos
+**[Acessar portfólio profissional](https://portfolio-nu-steel-35.vercel.app/)**
 
-- **Node.js:** `>= 20.19` (testado com `v23.11.0`)
-- **npm:** `>= 10`
-- **Git**
+## 👩‍💻 Sobre mim
 
-## Instalação
+Sou formada em Análise e Desenvolvimento de Sistemas, pós-graduanda em Gestão Pública e atualmente atuo como Residente Técnica na Secretaria de Inovação e Inteligência Artificial do Estado do Paraná (SEIA).
 
-```bash
-git clone <url-do-repositorio>
-cd fernanda-larocca-portfolio
-npm install
-```
+Minha trajetória profissional reúne experiências em desenvolvimento Back-end e Full Stack, suporte técnico, integração de sistemas, desenvolvimento web e inovação tecnológica.
 
-## Configuração de Ambiente
+Tenho interesse especial por desenvolvimento de software, engenharia de software, inteligência artificial, transformação digital e soluções tecnológicas voltadas à resolução de problemas.
 
-Copie `.env.example` para `.env` e ajuste as variáveis conforme necessário:
+## 📖 Sobre o projeto
 
-```bash
-cp .env.example .env
-```
+Este portfólio foi desenvolvido com o objetivo de reunir, em um único ambiente, minha trajetória profissional, competências técnicas, formação acadêmica, certificações e projetos desenvolvidos ao longo da minha carreira.
 
-Variáveis disponíveis:
+Além de apresentar minhas experiências, o projeto também representa a aplicação prática dos meus conhecimentos em desenvolvimento web, arquitetura de software, organização de código, internacionalização, acessibilidade e experiência do usuário.
 
-- `NUXT_PUBLIC_SITE_URL`: URL pública do site (usada em canonical, Open Graph, `sitemap.xml` e `robots.txt`).
-- `NUXT_RESEND_API_KEY`: Chave opcional da API do [Resend](https://resend.com) para envio real de e-mails pelo formulário de contato.
-- `NUXT_CONTACT_TO_EMAIL`: E-mail de destino das mensagens recebidas pelo formulário.
-- `NUXT_CONTACT_FROM_EMAIL`: Remetente autorizado no Resend.
+Desenvolvido com Nuxt 4, Vue 3, TypeScript e Tailwind CSS v4, o portfólio possui uma interface moderna, responsiva e bilíngue, com atenção à manutenibilidade, ao desempenho e à organização do conteúdo.
 
-> **Importante:** Quando `NUXT_RESEND_API_KEY` e `NUXT_CONTACT_TO_EMAIL` não estiverem configurados, o formulário informa honestamente que o envio automático não está habilitado e retorna HTTP `503` sem simular envios fictícios.
+## ✨ Principais funcionalidades
 
-## Comandos Principais
+- Apresentação do perfil e da trajetória profissional;
+- Histórico de experiências profissionais;
+- Competências técnicas organizadas por categorias;
+- Catálogo de projetos com páginas individuais;
+- Galeria de imagens com visualização ampliada;
+- Apresentação de formação acadêmica;
+- Listagem de cursos e certificações;
+- Disponibilização do currículo em português e inglês;
+- Internacionalização completa (PT-BR e EN-US);
+- Alternância entre temas claro e escuro;
+- Interface responsiva para diferentes dispositivos;
+- Animações e transições de interface;
+- Formulário de contato com integração à API do Resend;
+- Navegação com recursos de acessibilidade;
+- Otimização para mecanismos de busca (SEO).
 
-```bash
-# Servidor de desenvolvimento
-npm run dev
+## 🛠️ Tecnologias utilizadas
 
-# Build de produção
-npm run build
+### Front-end
 
-# Pré-visualização do build de produção
-npm run preview
+| Tecnologia | Aplicação |
+|---|---|
+| Nuxt 4 | Framework principal e estrutura da aplicação |
+| Vue 3 | Desenvolvimento de componentes com Composition API |
+| TypeScript | Tipagem estática e segurança de tipos |
+| Tailwind CSS v4 | Estilização e responsividade |
+| Motion for Vue | Animações e transições |
+| VueUse | Utilitários e funcionalidades reativas |
+| Lucide | Biblioteca de ícones |
+| Fontsource | Gerenciamento de fontes tipográficas |
 
-# Verificação de tipos TypeScript
-npm run typecheck
+### Back-end e integrações
 
-# Lint e formatação
-npm run lint
-npm run format:check
+| Tecnologia | Aplicação |
+|---|---|
+| Nitro | Rotas e funcionalidades server-side |
+| Resend | Integração para envio de e-mails |
+| Node.js | Ambiente de execução JavaScript |
 
-# Testes unitários (Vitest)
-npm run test:unit
+### Internacionalização
 
-# Testes E2E e acessibilidade (Playwright + Axe)
-npm run test:e2e
-```
+| Tecnologia | Aplicação |
+|---|---|
+| Nuxt i18n | Gerenciamento de idiomas e traduções |
+| PT-BR | Idioma principal |
+| EN-US | Versão internacional |
 
-## Estrutura de Diretórios
+### Qualidade de código e testes
 
-```text
-fernanda-larocca-portfolio/
-├── app/
-│   ├── assets/css/main.css        # Tokens de design, tema dark/light e Tailwind v4
-│   ├── components/                # Componentes reutilizáveis e seções
-│   ├── composables/               # Hooks reativos (tema, seção ativa, currículo, dados)
-│   ├── data/                      # Conteúdo centralizado e editável em TypeScript
-│   ├── layouts/                   # Layout padrão acessível (skip-link, header, footer)
-│   ├── pages/                     # Página inicial e rotas /projetos/[slug]
-│   ├── plugins/                   # Persistência de idioma entre sessões
-│   ├── types/                     # Contratos TypeScript
-│   ├── utils/                     # Validação de formulário, filtros e sanitização
-│   ├── app.vue
-│   └── error.vue
-├── i18n/locales/                  # Traduções pt-BR.json e en-US.json
-├── public/                        # Favicon, ilustrações dos projetos e diretório /docs
-├── server/                        # Rotas Nitro (/api/contact, /sitemap.xml, /robots.txt)
-└── tests/                         # Testes unitários (Vitest) e E2E (Playwright)
-```
+| Tecnologia | Aplicação |
+|---|---|
+| ESLint | Padronização e análise de código |
+| Prettier | Formatação de código |
+| Vitest | Testes unitários |
+| Playwright | Testes end-to-end |
+| Axe Core | Testes de acessibilidade |
+| Happy DOM | Ambiente de execução de testes |
 
-## Como Atualizar Conteúdo sem Alterar Componentes
+### Infraestrutura e ferramentas
 
-Todo o conteúdo profissional está centralizado na pasta `app/data/`:
+| Tecnologia | Aplicação |
+|---|---|
+| Git | Controle de versão |
+| GitHub | Hospedagem e gerenciamento do código-fonte |
+| npm | Gerenciamento de dependências |
+| Vite | Ferramenta de desenvolvimento e build |
+| Vercel | Hospedagem e publicação da aplicação |
 
-- **Links externos, GitHub, e-mail público e foto profissional:** edite `app/data/site.config.ts`.
-  - Para habilitar fotografia real, adicione a imagem otimizada em `public/images/` (ex.: `fernanda-larocca.webp`) e informe o caminho em `avatar.src`.
-- **Currículos em PDF (PT-BR e EN-US):**
-  1. Salve os arquivos PDF em `public/docs/` (ex.: `curriculo-fernanda-larocca-pt.pdf`).
-  2. Em `app/data/site.config.ts`, preencha `resume['pt-BR'].path` / `resume['en-US'].path` e altere `available: true`.
-- **Experiências, Tecnologias, Projetos, Formação e Certificações:** edite `experiences.ts`, `skills.ts`, `projects.ts`, `education.ts` e `certifications.ts`.
+## 🏗️ Arquitetura e organização
 
-## Publicação na Vercel
+O projeto foi estruturado de forma modular, com separação de responsabilidades e componentes reutilizáveis, facilitando sua manutenção e evolução.
 
-1. Faça push do repositório para o GitHub/GitLab/Bitbucket.
-2. Importe o projeto no painel da **Vercel** (o framework **NuxtJS** é detectado automaticamente via `vercel.json`).
-3. Configure as variáveis de ambiente (`NUXT_PUBLIC_SITE_URL` e, se desejar ativar o formulário por e-mail, `NUXT_RESEND_API_KEY`, `NUXT_CONTACT_TO_EMAIL`, `NUXT_CONTACT_FROM_EMAIL`).
-4. Clique em **Deploy**.
+Entre as principais decisões técnicas adotadas, destacam-se:
+
+- Componentização da interface;
+- Centralização dos dados profissionais;
+- Separação entre conteúdo, apresentação e lógica;
+- Utilização de TypeScript em modo estrito;
+- Reutilização de composables;
+- Internacionalização integrada à arquitetura;
+- Rotas dinâmicas para apresentação dos projetos;
+- Validação e sanitização de dados;
+- Integração com serviços externos por meio de rotas server-side;
+- Gerenciamento de temas e preferências do usuário.
+
+Essa organização permite atualizar experiências, competências, projetos e certificações sem a necessidade de modificar diretamente os componentes da interface.
+
+## 🎨 Design e experiência do usuário
+
+A identidade visual do portfólio foi desenvolvida com foco em uma apresentação profissional, moderna e minimalista.
+
+O projeto considera aspectos como:
+
+- Consistência visual;
+- Hierarquia de informações;
+- Legibilidade e contraste;
+- Responsividade;
+- Navegação intuitiva;
+- Temas claro e escuro;
+- Animações com suporte à preferência por movimento reduzido;
+- Acessibilidade digital.
+
+## 🚀 Desempenho e SEO
+
+O portfólio utiliza recursos do ecossistema Nuxt para favorecer o desempenho da aplicação e sua indexação nos mecanismos de busca.
+
+- Renderização server-side (SSR);
+- Metadados para mecanismos de busca;
+- Open Graph;
+- URLs canônicas;
+- Sitemap XML;
+- Robots.txt;
+- Estrutura semântica;
+- Rotas dinâmicas;
+- Otimização de recursos.
+
+## 📂 Projetos profissionais
+
+O portfólio reúne projetos desenvolvidos em diferentes contextos profissionais, com destaque para sistemas web, gestão pública, inovação tecnológica e integração de soluções.
+
+Cada projeto apresenta informações sobre:
+
+- Contexto e problemática;
+- Solução desenvolvida;
+- Minha participação;
+- Funcionalidades implementadas;
+- Tecnologias utilizadas;
+- Desafios técnicos;
+- Resultados, quando disponíveis;
+- Registros visuais.
+
+Alguns projetos podem apresentar restrições quanto à disponibilização do código-fonte, demonstrações ou imagens, em respeito à confidencialidade das informações institucionais.
+
+## 🔄 Evolução contínua
+
+Este portfólio é um projeto em constante evolução, atualizado conforme adquiro novas experiências, desenvolvo projetos, aprimoro minhas competências e amplio meus conhecimentos na área de tecnologia.
+
+O próprio desenvolvimento do portfólio faz parte desse processo de aprendizado e aperfeiçoamento profissional.
+
+## 📬 Contato
+
+Estou aberta a novas oportunidades profissionais, conexões e troca de conhecimentos nas áreas de desenvolvimento de software, análise de sistemas e inovação tecnológica.
+
+Acesse meu portfólio para conhecer meus projetos, consultar meu currículo e encontrar meus canais de contato.
+
+**[Acessar portfólio profissional](https://portfolio-nu-steel-35.vercel.app/)**
+
+---
+
+<p align="center">
+  Desenvolvido por <strong>Fernanda Larocca</strong>
+</p>
+
+<p align="center">
+  Nuxt 4 • Vue 3 • TypeScript • Tailwind CSS v4
+</p>
