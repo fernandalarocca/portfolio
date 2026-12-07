@@ -265,8 +265,8 @@ export const projectsData: ProjectItem[] = [
   },
   category: 'web-development',
   categoryLabel: {
-    'pt-BR': 'Desenvolvimento Web & Portfólio',
-    'en-US': 'Web Development & Portfolio'
+    'pt-BR': 'Desenvolvimento Web',
+    'en-US': 'Web Development'
   },
   shortDescription: {
     'pt-BR':
