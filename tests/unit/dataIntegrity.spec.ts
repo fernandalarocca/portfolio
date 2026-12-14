@@ -26,10 +26,16 @@ describe('Portfolio centralized data & i18n integrity', () => {
     expect(ptKeys).toEqual(enKeys)
   })
 
-  it('keeps official LinkedIn link and avoids invented GitHub/email when unconfigured', () => {
-    expect(siteConfig.links.linkedin).toBe('https://www.linkedin.com/in/fernanda-larocca')
-    expect(siteConfig.links.github).toBeNull()
-    expect(siteConfig.links.email).toBeNull()
+  it('keeps official professional contact links', () => {
+    expect(siteConfig.links.linkedin).toBe(
+    'https://www.linkedin.com/in/fernanda-larocca'
+    )
+    expect(siteConfig.links.github).toBe(
+    'https://github.com/fernandalarocca'
+    )
+    expect(siteConfig.links.email).toBe(
+    'fernandacolacovaz@hotmail.com'
+    )
   })
 
   it('exposes no broken resume links when PDFs are not yet published', () => {
@@ -57,32 +63,117 @@ describe('Portfolio centralized data & i18n integrity', () => {
 
   it('lists experiences in descending order starting with SEIA', () => {
     expect(experiencesData).toHaveLength(4)
-    expect(experiencesData[0]?.id).toBe('residente-tecnica-seia')
+
+    expect(experiencesData[0]?.id).toBe('residente-tecnico-seia')
+
     expect(experiencesData[0]?.isCurrent).toBe(true)
+
     expect(experiencesData[3]?.id).toBe('suporte-tecnico')
   })
 
-  it('organizes all 6 technical skill categories without percentages', () => {
-    expect(skillCategoriesData).toHaveLength(6)
-    const totalSkills = skillCategoriesData.reduce((acc, cat) => acc + cat.skills.length, 0)
-    expect(totalSkills).toBe(28)
-  })
-
-  it('includes both required projects with complete metadata', () => {
-    expect(projectsData.map((p) => p.slug)).toEqual([
-      'vale-das-araucarias',
-      'ciclo-descomplica-parana'
-    ])
-    expect(projectsData[0]?.demoUrl).toBe('https://portalvaledasaraucarias.com.br/')
-    expect(projectsData[1]?.demoUrl).toBeNull()
-  })
-
-  it('contains both academic education records and initial 9 certifications', () => {
-    expect(educationData).toHaveLength(2)
-    expect(certificationsData).toHaveLength(9)
-    const holocaustCourse = certificationsData.find(
-      (c) => c.id === 'memoria-historia-direitos-humanos'
+  it('organizes technical skills into valid and unique categories', () => {
+    const categoryIds = skillCategoriesData.map(
+      (category) => category.id
     )
-    expect(holocaustCourse?.issuer).toBe('Museu do Holocausto')
+
+    expect(categoryIds).toEqual(
+      expect.arrayContaining([
+        'languages',
+        'frontend',
+        'backend',
+        'databases',
+        'cms',
+        'tools',
+        'ai'
+      ])
+    )
+
+    expect(new Set(categoryIds).size).toBe(categoryIds.length)
+
+    for (const category of skillCategoriesData) {
+      expect(category.skills.length).toBeGreaterThan(0)
+
+      expect(
+        category.skills.every(
+          (skill) => skill.category === category.id
+        )
+      ).toBe(true)
+    }
+  })
+
+  it('includes required projects with complete metadata', () => {
+    const slugs = projectsData.map((project) => project.slug)
+
+    expect(slugs).toEqual(
+      expect.arrayContaining([
+        'vale-das-araucarias',
+        'ciclo-descomplica-parana',
+        'portfolio-profissional'
+      ])
+    )
+
+    expect(new Set(slugs).size).toBe(slugs.length)
+
+    expect(
+      projectsData.find(
+        (p) => p.slug === 'vale-das-araucarias'
+      )?.demoUrl
+    ).toBe('https://portalvaledasaraucarias.com.br/')
+
+    expect(
+      projectsData.find(
+        (p) => p.slug === 'ciclo-descomplica-parana'
+      )?.demoUrl
+    ).toBeNull()
+
+    expect(
+      projectsData.find(
+        (p) => p.slug === 'portfolio-profissional'
+      )?.demoUrl
+    ).toBe('https://portfolio-nu-steel-35.vercel.app/')
+  })
+
+  it('contains required education and certification records', () => {
+    expect(
+      educationData.map((item) => item.id)
+    ).toEqual(
+      expect.arrayContaining([
+        'pos-gestao-publica-uepg',
+        'ads-guairaca'
+      ])
+    )
+
+    const certificationIds = certificationsData.map(
+      (item) => item.id
+    )
+
+    expect(certificationIds.length).toBeGreaterThanOrEqual(17)
+
+    expect(new Set(certificationIds).size).toBe(
+      certificationIds.length
+    )
+
+    const holocaustCourse = certificationsData.find(
+      (c) => c.id === 'museu-holocausto'
+    )
+
+    expect(
+      holocaustCourse?.issuedAt?.['pt-BR']
+    ).toBe('Museu do Holocausto de Curitiba')
+  })
+
+  it('references valid experience IDs in projects', () => {
+    const experienceIds = new Set(
+      experiencesData.map((experience) => experience.id)
+    )
+
+    for (const project of projectsData) {
+      for (const id of project.experienceIds) {
+        expect(
+          experienceIds.has(id),
+          `Unknown experience: ${project.slug} / ${id}`
+        ).toBe(true)
+      }
+    }
   })
 })

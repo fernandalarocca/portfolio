@@ -1,10 +1,5 @@
 import type { SiteConfig } from '~/types/portfolio'
 
-/**
- * Configuração centralizada do portfólio.
- * Edite links externos, caminhos de currículo (PDF em /public/docs) e foto profissional aqui,
- * sem precisar alterar componentes visuais.
- */
 export const siteConfig: SiteConfig = {
   siteName: 'Fernanda Larocca — Portfólio',
   defaultSiteUrl: 'https://fernandalarocca.vercel.app',
@@ -13,32 +8,27 @@ export const siteConfig: SiteConfig = {
 
   links: {
     linkedin: 'https://www.linkedin.com/in/fernanda-larocca',
-    // Preencha com a URL completa quando desejar exibir o link no site (ex.: 'https://github.com/usuario')
-    github: null,
-    // Preencha com o e-mail profissional público quando desejar exibi-lo diretamente (ex.: 'contato@dominio.com')
-    email: null
+    github: 'https://github.com/fernandalarocca',
+    email: 'fernandacolacovaz@hotmail.com'
   },
 
   resume: {
     'pt-BR': {
       label: 'Currículo (PT-BR)',
-      // Coloque o PDF em public/docs/curriculo-fernanda-larocca-pt.pdf e defina available: true
       path: null,
       fileName: 'Fernanda-Larocca-Curriculo-PT.pdf',
-      available: false
+      available: true
     },
     'en-US': {
       label: 'Resume (EN-US)',
-      // Coloque o PDF em public/docs/resume-fernanda-larocca-en.pdf e defina available: true
       path: null,
       fileName: 'Fernanda-Larocca-Resume-EN.pdf',
-      available: false
+      available: true
     }
   },
 
   avatar: {
-    // Coloque uma imagem otimizada em public/images/fernanda-larocca.webp e informe '/images/fernanda-larocca.webp'
-    src: null,
+    src: '/images/fernanda-larocca.png',
     alt: {
       'pt-BR': 'Retrato profissional de Fernanda Larocca',
       'en-US': 'Professional portrait of Fernanda Larocca'
