@@ -1,10 +1,5 @@
 import type { ProjectItem } from '~/types/portfolio'
 
-/**
- * Projetos profissionais centralizados.
- * Para adicionar um novo projeto, inclua um novo objeto neste array sem alterar os componentes visuais.
- * Nunca exponha código institucional, credenciais, documentos internos ou informações confidenciais.
- */
 export const projectsData: ProjectItem[] = [
   {
     slug: 'vale-das-araucarias',
@@ -253,7 +248,7 @@ export const projectsData: ProjectItem[] = [
     ],
     demoUrl: null,
     repoUrl: null,
-    experienceIds: ['residente-tecnica-seia', 'desenvolvedora-back-end'],
+    experienceIds: ['residente-tecnico-seia', 'desenvolvedor-back-end'],
     featured: true,
     year: null
   },

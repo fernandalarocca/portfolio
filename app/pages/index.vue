@@ -103,6 +103,7 @@ useHead(() => ({
     <ExperienceSection />
     <SkillsSection />
     <ProjectsSection />
+    <GitHubSection />
     <EducationSection />
     <CertificationsSection />
     <ContactSection />

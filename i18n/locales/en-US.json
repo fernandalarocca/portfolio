@@ -8,6 +8,7 @@
     "experience": "Experience",
     "skills": "Technologies",
     "projects": "Projects",
+    "github": "GitHub",
     "education": "Education",
     "certifications": "Certifications",
     "contact": "Contact",
@@ -104,6 +105,13 @@
       "lightboxPrev": "Previous image",
       "lightboxNext": "Next image"
     }
+  },
+  "github": {
+    "eyebrow": "GitHub",
+    "title": "Code & Development",
+    "subtitle": "Explore my personal projects, academic projects and development activities on GitHub.",
+    "profileDescription": "Software development, innovation and continuous learning.",
+    "viewProfile": "View GitHub profile"
   },
   "education": {
     "eyebrow": "05 // Education",
