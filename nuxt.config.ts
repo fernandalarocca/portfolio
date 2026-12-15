@@ -18,14 +18,21 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()]
   },
 
+  
   runtimeConfig: {
   resendApiKey: '',
   contactToEmail: '',
   contactFromEmail: 'Portfolio <onboarding@resend.dev>',
+
+  githubToken: '',
+  githubGraphqlToken: '',
+  githubShowCalendar: false,
+
   public: {
     siteUrl: 'https://portfolio-nu-steel-35.vercel.app/'
   }
   },
+
 
   i18n: {
   baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://portfolio-nu-steel-35.vercel.app',

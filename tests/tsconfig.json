@@ -9,5 +9,9 @@
   "include": [
     "./**/*.ts",
     "../.nuxt/nuxt.d.ts"
-  ]
+  ],
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true
+  }
 }

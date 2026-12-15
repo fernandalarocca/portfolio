@@ -125,7 +125,7 @@ const handleSubmit = async () => {
   <form
     novalidate
     data-testid="contact-form"
-    class="surface-card space-y-5 rounded-2xl p-6 sm:p-8"
+    class="surface-card w-full min-w-0 max-w-full space-y-5 rounded-2xl p-6 sm:p-8"
     @submit.prevent="handleSubmit"
   >
     <div class="flex items-center justify-between gap-2">
