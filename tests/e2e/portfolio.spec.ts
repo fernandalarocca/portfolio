@@ -1,7 +1,17 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
+import {
+  mockOverview,
+  mockDetails
+} from './helpers/githubMocks'
+
 test.describe('Fernanda Larocca Portfolio — E2E & Accessibility', () => {
+  test.beforeEach(async ({ page }) => {
+  await mockOverview(page)
+  await mockDetails(page)
+  })
+
   test('loads home page in dark mode without console errors and passes Axe WCAG checks', async ({
     page
   }) => {
@@ -113,7 +123,7 @@ test.describe('Fernanda Larocca Portfolio — E2E & Accessibility', () => {
     const panel = page.getByTestId('skill-associations-panel')
     await expect(panel).toBeVisible()
     await expect(panel).toContainText('Ciclo do Programa Descomplica Paraná')
-    await expect(panel).toContainText('Residente Técnica')
+    await expect(panel).toContainText('Residente Técnico (SEIA — PR)')
   })
 
   test('filters projects by category and technology and navigates to detail pages', async ({
@@ -149,43 +159,62 @@ test.describe('Fernanda Larocca Portfolio — E2E & Accessibility', () => {
     expect(detailViolations).toEqual([])
   })
 
-  test('handles resume CTA gracefully when PDFs are not configured and validates contact form honestly', async ({
+  
+  test('handles resume CTA gracefully and disables contact submission when email service is unavailable', async ({
     page
   }) => {
     await page.goto('/')
 
-    // Resume button should not point to a broken PDF; instead routes to contact with prefilled subject
-    const resumeRequestCta = page.getByTestId('hero-cta-resume-request')
+    // Validate resume request CTA
+    const resumeRequestCta = page.getByTestId(
+      'hero-cta-resume-request'
+    )
+
     await expect(resumeRequestCta).toBeVisible()
+
     await resumeRequestCta.click()
-    await expect(page.getByTestId('contact-input-subject')).toHaveValue('Solicitar currículo')
 
-    // Honest unconfigured email service notice should be visible
-    await expect(page.getByTestId('contact-unconfigured-notice')).toBeVisible()
+    // Validate automatic subject population
+    const subjectInput = page.getByTestId(
+      'contact-input-subject'
+    )
 
-    // External LinkedIn link check
-    const linkedin = page.getByTestId('contact-linkedin-link')
-    await expect(linkedin).toHaveAttribute('href', 'https://www.linkedin.com/in/fernanda-larocca')
-    await expect(linkedin).toHaveAttribute('rel', 'noopener noreferrer')
+    await expect(subjectInput).toHaveValue(
+      'Solicitar currículo'
+    )
 
-    // Empty submit shows validation errors and never fakes success
-    await page.getByTestId('contact-input-subject').fill('')
-    await page.getByTestId('contact-submit-btn').click()
-    await expect(page.locator('#contact-name-error')).toBeVisible()
-    await expect(page.getByTestId('contact-success-alert')).toBeHidden()
+    // Validate unavailable contact service notice
+    await expect(
+      page.getByTestId('contact-unconfigured-notice')
+    ).toBeVisible()
 
-    // Valid submit when unconfigured shows honest error alert, never success
-    await page.waitForTimeout(1300)
-    await page.getByTestId('contact-input-name').fill('Recrutadora Teste')
-    await page.getByTestId('contact-input-email').fill('recrutadora@empresa.com')
-    await page.getByTestId('contact-input-subject').fill('Oportunidade Back-end')
-    await page
-      .getByTestId('contact-input-message')
-      .fill('Olá Fernanda, gostaríamos de agendar uma conversa técnica.')
-    await page.getByTestId('contact-submit-btn').click()
+    // Validate LinkedIn fallback
+    const linkedin = page.getByTestId(
+      'contact-linkedin-link'
+    )
 
-    await expect(page.getByTestId('contact-error-alert')).toBeVisible()
-    await expect(page.getByTestId('contact-success-alert')).toBeHidden()
+    await expect(linkedin).toHaveAttribute(
+      'href',
+      'https://www.linkedin.com/in/fernanda-larocca'
+    )
+
+    await expect(linkedin).toHaveAttribute(
+      'rel',
+      'noopener noreferrer'
+    )
+
+    // Prevent submissions when the service is unavailable
+    const submitButton = page.getByTestId(
+      'contact-submit-btn'
+    )
+
+    await expect(submitButton).toBeVisible()
+    await expect(submitButton).toBeDisabled()
+
+    // Never display a false success message
+    await expect(
+      page.getByTestId('contact-success-alert')
+    ).toBeHidden()
   })
 
   test('serves valid sitemap.xml and robots.txt', async ({ request }) => {

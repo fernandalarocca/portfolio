@@ -180,7 +180,6 @@ const closeResumeMenu = () => {
               v-if="hasEmail && siteConfig.links.email"
               :href="`mailto:${siteConfig.links.email}`"
               data-testid="hero-email-link"
-              :aria-label="t('hero.emailLabel')"
               class="inline-flex items-center gap-2 rounded-lg border border-(--border-subtle) bg-(--bg-surface) px-3.5 py-2 text-xs font-medium text-(--text-secondary) transition-colors hover:border-brand-blue hover:text-brand-blue dark:hover:border-brand-cyan dark:hover:text-brand-cyan"
             >
               <Mail class="h-4 w-4" aria-hidden="true" />

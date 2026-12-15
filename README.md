@@ -69,6 +69,20 @@ Tenho interesse em desenvolvimento de software, engenharia de software, intelig�
 - Links para demonstrações e repositórios.
 - Avisos de confidencialidade para projetos institucionais.
 
+### Integração com GitHub
+
+- Integração dinâmica com as APIs REST e GraphQL do GitHub.
+- Exibição automatizada de estatísticas do perfil profissional.
+- Quantidade de repositórios públicos, estrelas e forks recebidos.
+- Distribuição das linguagens predominantes nos repositórios.
+- Calendário de contribuições dos últimos 12 meses.
+- Apresentação dos repositórios fixados no perfil.
+- Atualização automática dos dados mediante renovação do cache.
+- Tratamento independente de indisponibilidade das APIs.
+- Internacionalização das informações em português e inglês.
+- Compatibilidade com os temas claro e escuro.
+- Proteção das credenciais e processamento das requisições no servidor com Nitro.
+
 ### Personalização e experiência do usuário
 
 - Internacionalização em português e inglês.
@@ -100,6 +114,10 @@ Tenho interesse em desenvolvimento de software, engenharia de software, intelig�
 | VueUse | Utilitários e funcionalidades reativas |
 | Lucide | Biblioteca de ícones |
 | Fontsource | Gerenciamento de fontes tipográficas |
+| GitHub REST API | Consulta de perfil, repositórios e estatísticas
+| GitHub GraphQL API | Repositórios fixados e calendário de contribuições
+| Nitro | Endpoints internos, gerenciamento de cache e proteção de credenciais
+| Resend | Processamento e envio de mensagens do formulário de contato
 
 ### Back-end e integrações
 
